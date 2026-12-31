@@ -1,19 +1,25 @@
-<h1 data-importer="text" align="left">hey there 👋</h1>
+# Привет, я malysh 👋
 
-###
+Делаю сайты, приложения и инструменты для автоматизации.
 
-<p data-importer="text" align="left">👨‍💻 About Me :<br><br>I am an aspiring Python developer from Russia, aiming to become a backend developer.<br><br>🚀 I am currently actively studying modern application architecture and Python backend development.<br><br>⚡️ In my free time, I practice writing clean code and explore automation and local AI tools.</p>
+## Мои проекты
 
-###
-
-<h2 data-importer="text" align="left">I code with</h2>
-
-###
-
-<div data-importer="techs" align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-</div>
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://tantalumsound.ru/"><img src="assets/tantalum.webp" width="270" alt="Главная страница TANTALUM с шапкой и каруселью комплектующих"></a><br>
+      <strong><a href="https://tantalumsound.ru/">TANTALUM ↗</a></strong><br>
+      Сайт бренда аудиотехники
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://meshpom.ru/"><img src="assets/mesh-helper.webp" width="270" alt="Главная страница МЭШ-помощника с меню и демонстрацией расширения"></a><br>
+      <strong><a href="https://meshpom.ru/">МЭШ-помощник ↗</a></strong><br>
+      Расширение для работы с журналом МЭШ
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/malysh-dev/Next"><img src="assets/next.webp" width="270" alt="Next на компьютере и телефоне"></a><br>
+      <strong><a href="https://github.com/malysh-dev/Next">Next ↗</a></strong><br>
+      Домашние задания из МЭШ на Windows и Android
+    </td>
+  </tr>
+</table>
